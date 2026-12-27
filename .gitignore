@@ -1,7 +1,11 @@
 node_modules/
 dist/
-data/
-uploads/
+/data/
+/uploads/
 .env
 .env.*
 *.tsbuildinfo
+!src/data/
+
+# Local Netlify folder
+.netlify
