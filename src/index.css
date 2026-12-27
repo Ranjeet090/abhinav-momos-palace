@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #FFF8EF;
+    color: #252522;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal category rails on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle section highlight animation when jumping from featured category card */
+@keyframes sectionPulse {
+  0% { box-shadow: 0 0 0 0 rgba(199, 67, 43, 0.28); }
+  50% { box-shadow: 0 0 0 8px rgba(199, 67, 43, 0.08); }
+  100% { box-shadow: 0 0 0 0 rgba(199, 67, 43, 0); }
+}
+
+.highlight-section {
+  animation: sectionPulse 1.4s ease-out;
+  border-radius: 1.5rem;
+}
+
+/* Print layout for QR code standee */
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-standee {
+    display: flex !important;
+    box-shadow: none !important;
+    border: 2px solid #24483D !important;
+    margin: 0 auto !important;
+    page-break-inside: avoid;
+  }
+}
