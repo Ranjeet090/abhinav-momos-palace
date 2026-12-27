@@ -547,7 +547,7 @@ export function AdminPage({
             <section className="max-w-xl rounded-3xl border border-saffron/70 bg-white p-6">
               <h2 className="font-display text-2xl font-bold">Primary Admin Password</h2>
               <p className="mt-2 text-sm leading-relaxed text-charcoal-muted">
-                The primary admin password is managed only in the server <code>.env</code> file as <code>PRIMARY_ADMIN_PASSWORD</code>. Update it there and restart the server. It cannot be changed or deleted from this dashboard.
+                The primary admin credentials are managed with the <code>PRIMARY_ADMIN_EMAIL</code> and <code>PRIMARY_ADMIN_PASSWORD</code> Functions environment variables. Update those values and run <code>npm run init-primary-admin</code> against the production database. The primary admin cannot be changed or deleted from this dashboard.
               </p>
             </section>
           ) : (

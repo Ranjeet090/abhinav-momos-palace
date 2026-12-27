@@ -2,6 +2,9 @@ node_modules/
 dist/
 data/
 uploads/
+.netlify/
+netlify/functions/*.zip
+netlify/functions/manifest.json
 .env
 .env.*
 *.tsbuildinfo

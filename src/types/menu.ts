@@ -62,7 +62,7 @@ export interface FeaturedCategoryCard {
   searchHint?: string;
 }
 
-export type DataSource = 'supabase' | 'seed';
+export type DataSource = 'netlify' | 'seed';
 
 export interface MenuPayload {
   categories: Category[];
