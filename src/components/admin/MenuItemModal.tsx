@@ -320,8 +320,7 @@ export function MenuItemModal({
                   className="w-full rounded-xl border border-charcoal/15 bg-ivory px-3.5 py-2 text-xs text-charcoal focus:border-tomato focus:outline-none"
                 />
                 <p className="text-[11px] text-charcoal-soft">
-                  Max 5 MB (JPG, PNG, WebP). Uploaded files are stored in the
-                  Supabase `menu-images` bucket.
+                  Max 4 MB (JPG, PNG, WebP, GIF). Uploaded files are stored in Netlify Blobs.
                 </p>
               </div>
             </div>

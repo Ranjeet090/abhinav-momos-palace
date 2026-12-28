@@ -112,13 +112,13 @@ export async function upsertRestaurantSettings(
   });
 }
 
-// --- Image Upload to Supabase Storage ---
+// --- Image Upload to Netlify Blobs ---
 export async function uploadMenuImage(file: File): Promise<string> {
-  if (!file.type.startsWith('image/')) {
-    throw new Error('Please upload a valid image file.');
+  if (!['image/jpeg', 'image/png', 'image/webp', 'image/gif'].includes(file.type)) {
+    throw new Error('Please upload a JPEG, PNG, WebP, or GIF image.');
   }
-  if (file.size > 5 * 1024 * 1024) {
-    throw new Error('Image size must be under 5 MB.');
+  if (file.size > 4 * 1024 * 1024) {
+    throw new Error('Image size must be under 4 MB.');
   }
 
   const form = new FormData();

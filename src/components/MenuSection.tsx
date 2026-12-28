@@ -98,7 +98,7 @@ export function MenuSection({
           </p>
         </div>
 
-        {/* Optional Supabase status notice */}
+        {/* Optional menu data warning */}
         {warning && (
           <div className="mb-6 rounded-2xl border border-saffron-dark/30 bg-saffron-light px-4 py-3 text-xs font-medium text-charcoal">
             {warning}
